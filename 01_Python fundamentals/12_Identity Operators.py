@@ -13,3 +13,10 @@ print(a is b)   #True bcz b stors a list
 a = [10, 20, 30]
 b = [10, 20, 30]
 print(a is not b)  #True bcz both list elements same but list varies
+
+#Using is with None
+name = None
+print(name is None)  #O/P:True
+
+name = "Jeevitha"
+print(name is None)   #O/P: False
