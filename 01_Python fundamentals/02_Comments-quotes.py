@@ -38,3 +38,12 @@ print("Addition:", a + b)
 print("Subtraction:", a - b)
 print("Multiplication:", a * b)
 print("Division:", a / b)
+
+#5)TRIPLE QUOTES
+"""
+This is a Python learning program.
+We are learning comments.
+This is a multiline string.
+"""
+
+print("Python Programming")
