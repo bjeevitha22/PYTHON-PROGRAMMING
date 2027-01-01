@@ -1,52 +1,36 @@
-# Python Programming – Beginner to Advanced
+# Python Programming – Codomax Internship
 
-Welcome to my Python Programming repository! 🐍
+## About
+This repository contains my Python programming notes and Google Colab coding exercises created based on the concepts learned and practical knowledge gained from all six tasks of my **Codomax Python Programming Internship**.
 
-This repository contains my Python learning journey, practice programs, coding exercises, and task solutions. I created this repository to organize and showcase the Python concepts I have learned and implemented through online learning, internship tasks, and hands-on practice.
+## Contents
+- Python programming notes (Google Docs)
+- Python coding exercises (Google Colab)
 
-## 📚 Repository Contents
+## Projects Completed
+As part of my Codomax Python Programming Internship, I successfully completed five Python projects. Here are the project names and their GitHub links:
 
-- Python Fundamentals
-- Variables and Data Types
-- Operators
-- Conditional Statements
-- Loops
-- Strings
-- Lists, Tuples, Sets, and Dictionaries
-- Functions
-- Default and Keyword Arguments
-- File Handling
-- Object-Oriented Programming (OOP)
-- Exception Handling
-- Python Practice Programs
-- Internship Task Solutions
-- Google Colab Notebooks
+1. **Project 1:** Student Management System 
+2. **Project 2:** Python Banking System
+3. **Project 3:** Python data analysis
+4. **Project 4:** Student Management REST API
+5. **Project 5:** Expense tracker
 
-## 💻 Learning Resources
-
-I practise Python programming through:
-
-- Online Internship Tasks
+## Tools & Technologies
+- Python
+- VS Code
 - Google Colab
-- ChatGPT-assisted learning and coding practice
-- Online tutorials and programming exercises
-
-## 🛠️ Tools & Technologies
-
-- Python 3
-- Google Colab
+- Google Docs
 - GitHub
 
-## 🎯 Repository Goals
+## Skills Learned
+- Problem-Solving
+- Practical Coding
 
-- Improve Python programming skills.
-- Practise coding from beginner to advanced levels.
-- Complete internship-related programming tasks.
-- Maintain and showcase my coding progress on GitHub.
+## Acknowledgement
+Thanks to **Codomax** for providing this opportunity to learn and improve my Python programming skills.
 
+## Author
+**Jeevitha B**
 
-**Learning, Practising, and Growing Every Day! 🚀**
-
----
-
-⭐ Thank you for visiting my repository!
+GitHub: [bjeevitha22](https://github.com/bjeevitha22)
